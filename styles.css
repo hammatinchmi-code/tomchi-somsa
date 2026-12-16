@@ -33,3 +33,9 @@
 .sticky-cart-button{border:0;border-radius:7px;padding:11px 14px;background:#d7783d;color:white;font:700 11px "DM Sans",sans-serif;white-space:nowrap}
 .sticky-cart-button:hover{background:#bd642f}
 @media(max-width:520px){.sticky-cart{bottom:calc(9px + env(safe-area-inset-bottom));padding:10px 11px}.sticky-cart-button{padding:10px 11px}}
+
+.product-image.image-unavailable{display:grid;place-items:center;background:#fffaf2;color:#8d7769;font-size:11px}
+.product-image.image-unavailable::after{content:"Rasm vaqtincha yuklanmadi"}
+.product-image-ichimlik{background:#fff!important}
+.product-image-ichimlik img{object-fit:contain!important;object-position:center;padding:8px}
+.product-image-sous img{object-fit:contain;background:#fff}
