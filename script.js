@@ -31,34 +31,72 @@ const cart = new Map();
 const cartPanel = document.getElementById("cart-panel");
 const overlay = document.getElementById("overlay");
 const dialog = document.getElementById("order-dialog");
+function productArt(p){
+  const esc = v => String(v).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+  const name = esc(p.name);
+  let svg = "";
+  if (p.category === "somsa") {
+    svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+      <defs><linearGradient id="pastry" x2="0" y2="1"><stop stop-color="#ffe7a9"/><stop offset=".55" stop-color="#e7a34b"/><stop offset="1" stop-color="#a95b27"/></linearGradient></defs>
+      <rect width="360" height="220" fill="#f8efe2"/><ellipse cx="180" cy="137" rx="150" ry="68" fill="#fff" stroke="#1d477c" stroke-width="8"/><ellipse cx="180" cy="137" rx="137" ry="57" fill="#f5eee2" stroke="#d6a85a" stroke-width="2"/>
+      <g fill="none" stroke="#1f477a" stroke-width="3"><path d="M54 133q11-18 22 0q-11 18-22 0M284 133q11-18 22 0q-11 18-22 0M170 183q10-17 20 0q-10 17-20 0"/></g>
+      <g stroke="#9e5528" stroke-width="3" fill="url(#pastry)"><path d="M78 148L134 53Q148 39 160 55L217 153Q220 170 199 173L96 171Q75 169 78 148Z"/><path d="M151 151L207 46Q219 31 231 49L288 151Q291 169 269 173L171 174Q149 170 151 151Z"/><path d="M122 155L172 81Q184 68 195 85L240 159Q243 174 222 178L140 178Q118 175 122 155Z"/></g>
+      <g fill="#fff0c9"><ellipse cx="131" cy="94" rx="3" ry="2"/><ellipse cx="150" cy="119" rx="3" ry="2"/><ellipse cx="183" cy="126" rx="3" ry="2"/><ellipse cx="218" cy="77" rx="3" ry="2"/><ellipse cx="243" cy="116" rx="3" ry="2"/><ellipse cx="204" cy="147" rx="3" ry="2"/></g>
+      <text x="180" y="211" text-anchor="middle" font-family="Arial" font-size="10" fill="#1f477a">TOMCHI SOMSA</text></svg>`;
+  } else if (p.category === "ichimlik") {
+    const juice = p.name.startsWith("Sochnaya Dolina");
+    const cola = p.name.includes("Coca-Cola");
+    const fanta = p.name.includes("Fanta");
+    const chartoq = p.name.includes("Chortoq");
+    const color = cola ? "#b71f27" : fanta ? "#f07819" : juice ? "#eaa52d" : "#2387b8";
+    const brand = cola ? "Coca-Cola" : fanta ? "FANTA" : juice ? "Sochnaya Dolina" : "CHORTOQ";
+    const size = (p.name.match(/(0,5|1) L/) || [""])[0];
+    if (juice) {
+      const flavor = p.name.includes("Olma") ? "OLMA" : p.name.includes("Shaftoli") ? "SHAFTOLI" : p.name.includes("O‘rik") ? "O‘RIK" : p.name.includes("Apelsin") ? "APELSIN" : "ANANAS";
+      svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220"><rect width="360" height="220" fill="#fff"/><ellipse cx="180" cy="199" rx="86" ry="9" fill="#e8e8e8"/><path d="M127 29h106l14 19v139q0 7-8 7H121q-8 0-8-8V48Z" fill="#fff" stroke="#d5d5d5" stroke-width="3"/><path d="M127 29h106l14 19H113Z" fill="#e3e7dc"/><rect x="206" y="15" width="25" height="18" rx="3" fill="#3c7d3c"/><rect x="119" y="84" width="123" height="73" rx="5" fill="${color}"/><text x="180" y="105" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#fff">Sochnaya</text><text x="180" y="120" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#fff">Dolina</text><text x="180" y="139" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#fff">${flavor}</text><text x="180" y="177" text-anchor="middle" font-family="Arial" font-size="14" fill="#4b6b39">1 L</text></svg>`;
+    } else {
+      const bottle = chartoq
+        ? `<path d="M151 28h58v23l15 19 7 110q1 18-17 18h-56q-18 0-17-18l7-110 15-19Z" fill="#b8e5ef" stroke="#4a9eb4" stroke-width="3"/><rect x="158" y="15" width="44" height="17" rx="4" fill="#1b6b95"/>`
+        : `<path d="M148 30h64v25l15 19 8 105q2 19-17 19h-76q-19 0-17-19l8-105 15-19Z" fill="${cola ? "#5a261c" : "#f7a33a"}" stroke="#d8d8d8" stroke-width="3"/><rect x="157" y="14" width="46" height="18" rx="4" fill="${color}"/>`;
+      svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220"><rect width="360" height="220" fill="#fff"/><ellipse cx="180" cy="201" rx="76" ry="9" fill="#e8e8e8"/>${bottle}<path d="M137 103q43-9 86 0v43q-43 9-86 0Z" fill="${color}"/><text x="180" y="121" text-anchor="middle" font-family="Arial" font-size="${chartoq?15:cola?19:18}" font-weight="bold" fill="#fff">${brand}</text><text x="180" y="137" text-anchor="middle" font-family="Arial" font-size="10" fill="#fff">${chartoq?"TABIIY SUV":cola?"ORIGINAL TASTE":"APELSIN"}</text><text x="180" y="185" text-anchor="middle" font-family="Arial" font-size="12" fill="#526879">${size}</text></svg>`;
+    }
+  } else {
+    const sauce = p.name.includes("Achchiq") ? "#a62f22" : "#e8d5ac";
+    const label = p.name.includes("Achchiq") ? "ACHCHIQ" : "SARIMSOQLI";
+    svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220"><rect width="360" height="220" fill="#fff"/><ellipse cx="180" cy="151" rx="105" ry="47" fill="#e5d4bd"/><ellipse cx="180" cy="144" rx="96" ry="38" fill="#fff" stroke="#b8a48d" stroke-width="4"/><ellipse cx="180" cy="141" rx="76" ry="26" fill="${sauce}"/><text x="180" y="148" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="#653b27">${label}</text></svg>`;
+  }
+  return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+}
 function renderProducts(filter="all"){
   const shown=products.filter(p=>filter==="all"||p.category===filter);
   grid.innerHTML=shown.map(p=>{
-    const fallback=p.name.startsWith("Sochnaya Dolina")
-      ?"https://naturaljuice.uz/wp-content/uploads/2025/09/Яюлоко-455x1024.png"
-      :p.category==="somsa"
-        ?"https://www.willflyforfood.net/wp-content/uploads/2021/12/uzbek-food-samsa.jpg"
-        :p.category==="ichimlik"
-          ?"https://api.a5apteka.uz/uploads/2025-06-20/dffca46d-2d51-4807-92c6-d6914ea7ec26.webp"
-          :"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp";
-    return `<article class="product-card"><div class="product-image product-image-${p.category}"><img loading="lazy" src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='${fallback}'">${p.tag?`<span class="product-tag">${p.tag}</span>`:""}</div><div class="product-info"><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><span class="product-price">${money(p.price)}</span><button class="add-button" data-add="${p.id}" aria-label="${p.name} savatga qo‘shish">+</button></div></div></article>`;
+    const fallback=productArt(p);
+    const selected=cart.get(p.id)||0;
+    return `<article class="product-card"><div class="product-image product-image-${p.category}"><img loading="lazy" src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='${fallback}'">${p.tag?`<span class="product-tag">${p.tag}</span>`:""}</div><div class="product-info"><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><span class="product-price">${money(p.price)}</span><div class="product-controls"><span class="quantity-count" data-qty-for="${p.id}">${selected}</span><button class="add-button" data-add="${p.id}" aria-label="${p.name} savatga qo‘shish">+</button></div></div></div></article>`;
   }).join("");
 }
 function renderCart(){
   const items=[...cart.entries()];
-  document.getElementById("cart-count").textContent=items.reduce((s,[,q])=>s+q,0);
-  document.getElementById("cart-items").innerHTML=items.length?items.map(([id,q])=>{const p=products.find(x=>x.id===id);return `<div class="cart-row"><div><b>${p.name}</b><small>${money(p.price)} × ${q} = ${money(p.price*q)}</small></div><div class="qty"><button data-minus="${id}" aria-label="Kamaytirish">−</button><b>${q}</b><button data-plus="${id}" aria-label="Ko‘paytirish">+</button></div></div>`}).join(""):'<p class="empty-cart">Savatingiz hozircha bo‘sh.</p>';
+  const count=items.reduce((s,[,q])=>s+q,0);
   const total=items.reduce((s,[id,q])=>s+products.find(p=>p.id===id).price*q,0);
+  document.getElementById("cart-count").textContent=count;
+  document.getElementById("cart-items").innerHTML=items.length?items.map(([id,q])=>{const p=products.find(x=>x.id===id);return `<div class="cart-row"><div><b>${p.name}</b><small>${money(p.price)} × ${q} = ${money(p.price*q)}</small></div><div class="qty"><button data-minus="${id}" aria-label="Kamaytirish">−</button><b>${q}</b><button data-plus="${id}" aria-label="Ko‘paytirish">+</button></div></div>`}).join(""):'<p class="empty-cart">Savatingiz hozircha bo‘sh.</p>';
   document.getElementById("cart-total").textContent=money(total);
   document.getElementById("dialog-total").textContent="Jami: "+money(total);
   document.getElementById("checkout").disabled=!items.length;
   document.getElementById("checkout").style.opacity=items.length?1:.5;
+  document.querySelectorAll("[data-qty-for]").forEach(el=>{el.textContent=cart.get(Number(el.dataset.qtyFor))||0;});
+  const sticky=document.getElementById("sticky-cart");
+  document.getElementById("sticky-count").textContent=count+" ta mahsulot";
+  document.getElementById("sticky-total").textContent=money(total);
+  sticky.classList.toggle("visible",count>0);
 }
 function openCart(){cartPanel.classList.add("open");cartPanel.setAttribute("aria-hidden","false");overlay.hidden=false;document.body.style.overflow="hidden"}
 function closeCart(){cartPanel.classList.remove("open");cartPanel.setAttribute("aria-hidden","true");overlay.hidden=true;document.body.style.overflow=""}
-grid.addEventListener("click",e=>{const b=e.target.closest("[data-add]");if(!b)return;const id=Number(b.dataset.add);cart.set(id,(cart.get(id)||0)+1);renderCart();b.textContent="✓";setTimeout(()=>b.textContent="+",700)});
+grid.addEventListener("click",e=>{const b=e.target.closest("[data-add]");if(!b)return;const id=Number(b.dataset.add);cart.set(id,(cart.get(id)||0)+1);renderCart();const q=grid.querySelector('[data-qty-for="'+id+'"]');if(q)q.textContent=cart.get(id);});
 document.getElementById("cart-items").addEventListener("click",e=>{const plus=e.target.closest("[data-plus]"),minus=e.target.closest("[data-minus]");if(plus){const id=Number(plus.dataset.plus);cart.set(id,(cart.get(id)||0)+1)}if(minus){const id=Number(minus.dataset.minus),q=(cart.get(id)||0)-1;if(q<=0)cart.delete(id);else cart.set(id,q)}renderCart()});
 document.getElementById("cart-open").addEventListener("click",openCart);
+document.getElementById("sticky-open").addEventListener("click",openCart);
 document.getElementById("cart-close").addEventListener("click",closeCart);
 overlay.addEventListener("click",closeCart);
 document.getElementById("checkout").addEventListener("click",()=>{if(!cart.size)return;closeCart();dialog.showModal();document.getElementById("form-status").textContent=""});
