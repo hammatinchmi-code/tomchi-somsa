@@ -1,17 +1,17 @@
 const products = [
-  {id:1,name:"Go‘shtli somsa",category:"somsa",description:"An'anaviy ta'm, shirali go‘shtli masalliq.",price:15000,image:"https://samarkandterrace.jp/assets/dish-samsa-B-gBZPNp.jpg",tag:"ENG SEVIMLI"},
-  {id:2,name:"Tovuqli somsa",category:"somsa",description:"Yumshoq tovuq go‘shti va xushbo‘y ziravorlar.",price:13000,image:"https://plovbox.ru/img/23593378.jpg",tag:"YANGI"},
-  {id:3,name:"Qovoqli somsa",category:"somsa",description:"Yengil va mazali qovoqli masalliq.",price:10000,image:"https://pbs.twimg.com/media/Fq7yhxeXgAADjU0.jpg",tag:""},
-  {id:4,name:"Kartoshkali somsa",category:"somsa",description:"To‘yimli kartoshka va mayin xamir.",price:9000,image:"https://lafoy.ru/photo_l/foto-2643-2.jpg",tag:""},
-  {id:5,name:"Go‘shtli mini somsa",category:"somsa",description:"Bir luqmalik, dasturxonga juda mos.",price:8000,image:"https://plovbox.ru/img/23593378.jpg",tag:""},
+  {id:1,name:"Go‘shtli somsa",category:"somsa",description:"An'anaviy ta'm, shirali go‘shtli masalliq.",price:15000,image:"https://pbs.twimg.com/media/Fq7yhxeXgAADjU0.jpg",tag:"ENG SEVIMLI"},
+  {id:2,name:"Tovuqli somsa",category:"somsa",description:"Yumshoq tovuq go‘shti va xushbo‘y ziravorlar.",price:13000,image:"https://avatars.mds.yandex.net/get-vertis-journal/4212087/Image_fx-19.jpg_1756128656383/1600x1600",tag:"YANGI"},
+  {id:3,name:"Qovoqli somsa",category:"somsa",description:"Yengil va mazali qovoqli masalliq.",price:10000,image:"https://avatars.mds.yandex.net/get-vertis-journal/4471904/204.JPG_1774261147966/1600x1600",tag:""},
+  {id:4,name:"Kartoshkali somsa",category:"somsa",description:"To‘yimli kartoshka va mayin xamir.",price:9000,image:"https://d3e5x5g6n8is1m.cloudfront.net/uploads/h4-samsa-is-a-signature-flaky-uzbek-meat-pastries-1739344975.jpg?q=75&w=1920",tag:""},
+  {id:5,name:"Go‘shtli mini somsa",category:"somsa",description:"Bir luqmalik, dasturxonga juda mos.",price:8000,image:"https://pbs.twimg.com/media/Fq7yhxeXgAADjU0.jpg",tag:""},
   {id:6,name:"Tandir somsa",category:"somsa",description:"Tandir uslubidagi oltinrang qarsildoq somsa.",price:18000,image:"https://samarkandterrace.jp/assets/dish-samsa-B-gBZPNp.jpg",tag:"MAXSUS"},
-  {id:7,name:"Qora choy",category:"ichimlik",description:"Somsa bilan juda mos keladigan damlangan choy.",price:5000,image:"https://www.afisha.uz/uploads/media/2018/05/0910650_m.jpeg",tag:""},
-  {id:8,name:"Cola",category:"ichimlik",description:"Sovutilgan gazli ichimlik.",price:8000,image:"https://images.bolt.eu/store/2025/2025-04-20/1e325bb3-2d0b-4928-9f4c-f03718f6927b.png",tag:""},
-  {id:9,name:"Mineral suv",category:"ichimlik",description:"Salqin ichimlik suvi.",price:4000,image:"https://images.ctfassets.net/33ggwxhtau8k/5WhKqYG57uSmofY9LkMUov/42665de191bca90aaf7166e8d3e52e73/interno_02.jpg",tag:""},
-  {id:10,name:"Ayran",category:"ichimlik",description:"Yengil va salqin qatiqli ichimlik.",price:7000,image:"https://www.atravel.blog/content/images/recipes/ayran.webp",tag:""},
-  {id:11,name:"Achchiq sous",category:"sous",description:"Somsa ta'mini yanada ochadigan achchiq sous.",price:3000,image:"https://haushaltwohnen.de/cdn/shop/articles/homemade-ketchup-mustard-mayonnaise-sauce-ingredients-dark-top-view_114579-4970_1200x1200.jpg?v=1637672283",tag:""},
-  {id:12,name:"Sarimsoqli sous",category:"sous",description:"Mayin va xushbo‘y sarimsoqli sous.",price:3000,image:"https://www.johnsburger.de/assets/img/speisen/38.webp",tag:""},
-  {id:13,name:"Ketchup",category:"sous",description:"Klassik pomidorli sous.",price:2000,image:"https://plovbox.ru/img/23593378.jpg",tag:""}
+  {id:7,name:"Qora choy",category:"ichimlik",description:"Somsa bilan juda mos keladigan damlangan choy.",price:5000,image:"https://media.assettype.com/outlooktraveller%2F2025-09-16%2Fwrkibol1%2Fchaikhana1.jpg?auto=format%2Ccompress&fit=max&w=640",tag:""},
+  {id:8,name:"Cola",category:"ichimlik",description:"Sovutilgan gazli ichimlik.",price:8000,image:"https://www.coembassy.com.cy/cdn/shop/files/CocaColaOriginal.jpg?v=1763134806&width=1200",tag:""},
+  {id:9,name:"Mineral suv",category:"ichimlik",description:"Salqin ichimlik suvi.",price:4000,image:"https://www.coembassy.com.cy/cdn/shop/files/CocaColaOriginal.jpg?v=1763134806&width=1200",tag:""},
+  {id:10,name:"Ayran",category:"ichimlik",description:"Yengil va salqin qatiqli ichimlik.",price:7000,image:"https://media.assettype.com/outlooktraveller%2F2025-09-16%2Fwrkibol1%2Fchaikhana1.jpg?auto=format%2Ccompress&fit=max&w=640",tag:""},
+  {id:11,name:"Achchiq sous",category:"sous",description:"Somsa ta'mini yanada ochadigan achchiq sous.",price:3000,image:"https://media-assets.lacucinaitaliana.it/photos/61fa6d3942d906ded98f1806/1%3A1/w_1280%2Cc_limit/ae2d4115-f1c9-40ce-9071-afb6f7a253ee.jpg",tag:""},
+  {id:12,name:"Sarimsoqli sous",category:"sous",description:"Mayin va xushbo‘y sarimsoqli sous.",price:3000,image:"https://media-assets.lacucinaitaliana.it/photos/61fa6d3942d906ded98f1806/1%3A1/w_1280%2Cc_limit/ae2d4115-f1c9-40ce-9071-afb6f7a253ee.jpg",tag:""},
+  {id:13,name:"Ketchup",category:"sous",description:"Klassik pomidorli sous.",price:2000,image:"https://media-assets.lacucinaitaliana.it/photos/61fa6d3942d906ded98f1806/1%3A1/w_1280%2Cc_limit/ae2d4115-f1c9-40ce-9071-afb6f7a253ee.jpg",tag:""}
 ];
 const money = n => new Intl.NumberFormat("uz-UZ").format(n) + " so‘m";
 const grid = document.getElementById("product-grid");
