@@ -17,3 +17,19 @@
 .product-card:hover .product-image-ichimlik img {
   transform: none;
 }
+
+
+/* Product quantity chips */
+.product-controls{display:flex;align-items:center;gap:7px}
+.quantity-count{min-width:27px;height:28px;padding:0 7px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #ead9c6;border-radius:18px;background:#fffaf2;color:#6b4a35;font-size:11px;font-weight:800;font-variant-numeric:tabular-nums}
+.product-image-ichimlik{background:#fff!important;padding:10px 16px;display:grid;place-items:center}
+.product-image-ichimlik img{object-fit:contain!important;object-position:center;padding:5px}
+.product-card:hover .product-image-ichimlik img{transform:none}
+.sticky-cart{position:fixed;z-index:30;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));width:min(700px,calc(100% - 28px));padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:12px;background:#38251c;color:#fff8ed;box-shadow:0 10px 34px #38251c55;opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,22px);transition:opacity .22s ease,transform .22s ease,visibility .22s ease}
+.sticky-cart.visible{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}
+.sticky-cart-info{display:flex;flex-direction:column;gap:4px}
+.sticky-cart-info b{font-size:12px}
+.sticky-cart-info span{font-size:11px;color:#f2c99e}
+.sticky-cart-button{border:0;border-radius:7px;padding:11px 14px;background:#d7783d;color:white;font:700 11px "DM Sans",sans-serif;white-space:nowrap}
+.sticky-cart-button:hover{background:#bd642f}
+@media(max-width:520px){.sticky-cart{bottom:calc(9px + env(safe-area-inset-bottom));padding:10px 11px}.sticky-cart-button{padding:10px 11px}}
