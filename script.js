@@ -1,17 +1,17 @@
 const products = [
-  {id:1,name:"Go‘shtli somsa",category:"somsa",description:"An'anaviy ta'm, shirali go‘shtli masalliq.",price:15000,image:"https://pbs.twimg.com/media/Fq7yhxeXgAADjU0.jpg",tag:"ENG SEVIMLI"},
+  {id:1,name:"Go‘shtli somsa",category:"somsa",description:"An'anaviy ta'm, shirali go‘shtli masalliq.",price:15000,image:"https://www.willflyforfood.net/wp-content/uploads/2021/12/uzbek-food-samsa.jpg",tag:"ENG SEVIMLI"},
   {id:2,name:"Tovuqli somsa",category:"somsa",description:"Yumshoq tovuq go‘shti va xushbo‘y ziravorlar.",price:13000,image:"https://avatars.mds.yandex.net/get-vertis-journal/4212087/Image_fx-19.jpg_1756128656383/1600x1600",tag:"YANGI"},
   {id:3,name:"Qovoqli somsa",category:"somsa",description:"Yengil va mazali qovoqli masalliq.",price:10000,image:"https://avatars.mds.yandex.net/get-vertis-journal/4471904/204.JPG_1774261147966/1600x1600",tag:""},
   {id:4,name:"Kartoshkali somsa",category:"somsa",description:"To‘yimli kartoshka va mayin xamir.",price:9000,image:"https://d3e5x5g6n8is1m.cloudfront.net/uploads/h4-samsa-is-a-signature-flaky-uzbek-meat-pastries-1739344975.jpg?q=75&w=1920",tag:""},
-  {id:5,name:"Go‘shtli mini somsa",category:"somsa",description:"Bir luqmalik, dasturxonga juda mos.",price:8000,image:"https://pbs.twimg.com/media/Fq7yhxeXgAADjU0.jpg",tag:""},
+  {id:5,name:"Go‘shtli mini somsa",category:"somsa",description:"Bir luqmalik, dasturxonga juda mos.",price:8000,image:"https://www.willflyforfood.net/wp-content/uploads/2021/12/uzbek-food-samsa.jpg",tag:""},
   {id:6,name:"Tandir somsa",category:"somsa",description:"Tandir uslubidagi oltinrang qarsildoq somsa.",price:18000,image:"https://samarkandterrace.jp/assets/dish-samsa-B-gBZPNp.jpg",tag:"MAXSUS"},
-  {id:7,name:"Qora choy",category:"ichimlik",description:"Somsa bilan juda mos keladigan damlangan choy.",price:5000,image:"https://media.assettype.com/outlooktraveller%2F2025-09-16%2Fwrkibol1%2Fchaikhana1.jpg?auto=format%2Ccompress&fit=max&w=640",tag:""},
-  {id:8,name:"Cola",category:"ichimlik",description:"Sovutilgan gazli ichimlik.",price:8000,image:"https://www.coembassy.com.cy/cdn/shop/files/CocaColaOriginal.jpg?v=1763134806&width=1200",tag:""},
-  {id:9,name:"Mineral suv",category:"ichimlik",description:"Salqin ichimlik suvi.",price:4000,image:"https://www.coembassy.com.cy/cdn/shop/files/CocaColaOriginal.jpg?v=1763134806&width=1200",tag:""},
-  {id:10,name:"Ayran",category:"ichimlik",description:"Yengil va salqin qatiqli ichimlik.",price:7000,image:"https://media.assettype.com/outlooktraveller%2F2025-09-16%2Fwrkibol1%2Fchaikhana1.jpg?auto=format%2Ccompress&fit=max&w=640",tag:""},
-  {id:11,name:"Achchiq sous",category:"sous",description:"Somsa ta'mini yanada ochadigan achchiq sous.",price:3000,image:"https://media-assets.lacucinaitaliana.it/photos/61fa6d3942d906ded98f1806/1%3A1/w_1280%2Cc_limit/ae2d4115-f1c9-40ce-9071-afb6f7a253ee.jpg",tag:""},
-  {id:12,name:"Sarimsoqli sous",category:"sous",description:"Mayin va xushbo‘y sarimsoqli sous.",price:3000,image:"https://media-assets.lacucinaitaliana.it/photos/61fa6d3942d906ded98f1806/1%3A1/w_1280%2Cc_limit/ae2d4115-f1c9-40ce-9071-afb6f7a253ee.jpg",tag:""},
-  {id:13,name:"Ketchup",category:"sous",description:"Klassik pomidorli sous.",price:2000,image:"https://media-assets.lacucinaitaliana.it/photos/61fa6d3942d906ded98f1806/1%3A1/w_1280%2Cc_limit/ae2d4115-f1c9-40ce-9071-afb6f7a253ee.jpg",tag:""}
+  {id:7,name:"Qora choy",category:"ichimlik",description:"Somsa bilan juda mos keladigan damlangan choy.",price:5000,image:"https://avatars.mds.yandex.net/get-vertis-journal/4080458/IMG_3530.jpeg_1713776519912/orig",tag:""},
+  {id:8,name:"Cola",category:"ichimlik",description:"Sovutilgan gazli ichimlik.",price:8000,image:"https://www.coca-cola.com/content/dam/onexp/kz/ru/brand-coca-cola/coca-cola-classic_product_image-desktop.jpg",tag:""},
+  {id:9,name:"Mineral suv",category:"ichimlik",description:"Salqin ichimlik suvi.",price:4000,image:"https://backend.orbitvu.com/sites/default/files/image/bottle-photography-black-reflectors-back-light.webp",tag:""},
+  {id:10,name:"Ayran",category:"ichimlik",description:"Yengil va salqin qatiqli ichimlik.",price:7000,image:"https://jurnalul.ro/thumbs/big3/2025/11/23/nutritionist-gustare-putine-calorii-slabit-18981686.png",tag:""},
+  {id:11,name:"Achchiq sous",category:"sous",description:"Somsa ta'mini yanada ochadigan achchiq sous.",price:3000,image:"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp",tag:""},
+  {id:12,name:"Sarimsoqli sous",category:"sous",description:"Mayin va xushbo‘y sarimsoqli sous.",price:3000,image:"https://server.veneziagrill.no/storage/component_items/1777198454_Hvitl%C3%B8kssaus.webp",tag:""},
+  {id:13,name:"Ketchup",category:"sous",description:"Klassik pomidorli sous.",price:2000,image:"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp",tag:""}
 ];
 const money = n => new Intl.NumberFormat("uz-UZ").format(n) + " so‘m";
 const grid = document.getElementById("product-grid");
@@ -21,7 +21,7 @@ const overlay = document.getElementById("overlay");
 const dialog = document.getElementById("order-dialog");
 function renderProducts(filter="all"){
   const shown=products.filter(p=>filter==="all"||p.category===filter);
-  grid.innerHTML=shown.map(p=>`<article class="product-card"><div class="product-image"><img loading="lazy" src="${p.image}" alt="${p.name}">${p.tag?`<span class="product-tag">${p.tag}</span>`:""}</div><div class="product-info"><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><span class="product-price">${money(p.price)}</span><button class="add-button" data-add="${p.id}" aria-label="${p.name} savatga qo‘shish">+</button></div></div></article>`).join("");
+  grid.innerHTML=shown.map(p=>`<article class="product-card"><div class="product-image"><img loading="lazy" src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='https://www.willflyforfood.net/wp-content/uploads/2021/12/uzbek-food-samsa.jpg'">${p.tag?`<span class="product-tag">${p.tag}</span>`:""}</div><div class="product-info"><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><span class="product-price">${money(p.price)}</span><button class="add-button" data-add="${p.id}" aria-label="${p.name} savatga qo‘shish">+</button></div></div></article>`).join("");
 }
 function renderCart(){
   const items=[...cart.entries()];
