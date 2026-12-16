@@ -35,11 +35,13 @@ const dialog = document.getElementById("order-dialog");
 function renderProducts(filter="all"){
   const shown=products.filter(p=>filter==="all"||p.category===filter);
   grid.innerHTML=shown.map(p=>{
-    const fallback=p.category==="somsa"
-      ?"https://www.willflyforfood.net/wp-content/uploads/2021/12/uzbek-food-samsa.jpg"
-      :p.category==="ichimlik"
-        ?"https://olcha.uz/image/original/products/2023-01-13/sok-sochnaya-dolina-1l-abrikos-189788-0.jpg"
-        :"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp";
+    const fallback=p.name.startsWith("Sochnaya Dolina")
+      ?"https://naturaljuice.uz/wp-content/uploads/2025/09/Яюлоко-455x1024.png"
+      :p.category==="somsa"
+        ?"https://www.willflyforfood.net/wp-content/uploads/2021/12/uzbek-food-samsa.jpg"
+        :p.category==="ichimlik"
+          ?"https://api.a5apteka.uz/uploads/2025-06-20/dffca46d-2d51-4807-92c6-d6914ea7ec26.webp"
+          :"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp";
     return `<article class="product-card"><div class="product-image"><img loading="lazy" src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='${fallback}'">${p.tag?`<span class="product-tag">${p.tag}</span>`:""}</div><div class="product-info"><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><span class="product-price">${money(p.price)}</span><button class="add-button" data-add="${p.id}" aria-label="${p.name} savatga qo‘shish">+</button></div></div></article>`;
   }).join("");
 }
