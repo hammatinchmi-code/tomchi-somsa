@@ -6,10 +6,10 @@ const products = [
   {id:5,name:"Go‘shtli mini somsa",category:"somsa",description:"Bir luqmalik, dasturxonga juda mos.",price:8000,image:"https://www.willflyforfood.net/wp-content/uploads/2021/12/uzbek-food-samsa.jpg",tag:""},
   {id:6,name:"Tandir somsa",category:"somsa",description:"Tandir uslubidagi oltinrang qarsildoq somsa.",price:18000,image:"https://plovbox.ru/img/23593378.jpg",tag:"MAXSUS"},
 
-  {id:7,name:"Coca-Cola 0,5 L",category:"ichimlik",description:"Plastik butilkada, 500 ml.",price:7000,image:"https://shop-de.selecta.com/cdn/shop/files/6414628_SHOP_CCR_0_5L_PET_FR_GER_D_CON_EAN5000112548068_R1_1500x.png?v=1686602626",tag:""},
-  {id:8,name:"Coca-Cola 1 L",category:"ichimlik",description:"Plastik butilkada, 1 litr.",price:10000,image:"https://paketmarket.rs/cdn/shop/files/1LCOCACOLASOKGAZPET.jpg?v=1756934980",tag:""},
-  {id:9,name:"Fanta 0,5 L",category:"ichimlik",description:"Apelsin ta'mli, plastik butilkada.",price:7000,image:"https://shop-de.selecta.com/cdn/shop/files/6525633_SHOP_FO_0_5L_PET_FR_GER_D_CON_EAN5000112548082_R1_1100x.png?v=1686603084",tag:""},
-  {id:10,name:"Fanta 1 L",category:"ichimlik",description:"Apelsin ta'mli, plastik butilkada.",price:10000,image:"https://d17zv3ray5yxvp.cloudfront.net/variants/VFnEmHGiuTfSnWzfpvg7o7Z4/a70cb9a78f2ebaa8f7e8fbd1e37477e125d59f8e7f82db2dd7143f15b15152bf",tag:""},
+  {id:7,name:"Coca-Cola 0,5 L",category:"ichimlik",description:"Plastik butilkada, 500 ml.",price:7000,image:"https://www.coca-cola.com/content/dam/onexp/mn/en/media-center/from-mongolian-website/cc_500ml.png",tag:""},
+  {id:8,name:"Coca-Cola 1 L",category:"ichimlik",description:"Plastik butilkada, 1 litr.",price:10000,image:"https://images.migrosone.com/sanalmarket/product/08010700/08010700_yan-c74476-1650x1650.jpg",tag:""},
+  {id:9,name:"Fanta 0,5 L",category:"ichimlik",description:"Apelsin ta'mli, plastik butilkada.",price:7000,image:"https://www.austriansupermarket.com/media/catalog/product/o/r/orange-pet-500ml-351973-von-fanta.jpg",tag:""},
+  {id:10,name:"Fanta 1 L",category:"ichimlik",description:"Apelsin ta'mli, plastik butilkada.",price:10000,image:"https://cdn.mafrservices.com/pim-content/UAE/media/product/976544/1759817408/976544_main.jpg",tag:""},
 
   {id:11,name:"Sochnaya Dolina — Olma 1 L",category:"ichimlik",description:"Olmadan tayyorlangan 1 litrli sharbat.",price:21000,image:"https://yastatic.net/avatars/get-grocery-goods/2998515/a124a26d-be64-40bb-8841-b1ff3c2f0050/500x500-orig",tag:""},
   {id:12,name:"Sochnaya Dolina — Shaftoli 1 L",category:"ichimlik",description:"Shaftoli va olma nektari, 1 litr.",price:21000,image:"https://naturaljuice.uz/wp-content/uploads/2025/09/persik-550x550-1.png",tag:""},
@@ -17,7 +17,7 @@ const products = [
   {id:14,name:"Sochnaya Dolina — Apelsin 1 L",category:"ichimlik",description:"Apelsin nektari, 1 litrli qadoq.",price:21000,image:"https://naturaljuice.uz/wp-content/uploads/2025/09/apelsin-520x520-1.png",tag:""},
   {id:15,name:"Sochnaya Dolina — Ananas 1 L",category:"ichimlik",description:"Ananas nektari, 1 litrli qadoq.",price:21000,image:"https://yastatic.net/avatars/get-grocery-goods/2888787/a2c3afdb-281a-4fcd-a3a4-1e5061e7605c/500x500-orig",tag:""},
 
-  {id:16,name:"Chortoq gazsiz suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://cdn.zoomda.uz/products/2025/11/08/1762563736288688620.webp",tag:""},
+  {id:16,name:"Chortoq gazsiz suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://chortoq.com/wp-content/uploads/2023/10/chortoq-suv-pet-partner-1.jpg",tag:""},
   {id:17,name:"Chortoq gazsiz suv 1 L",category:"ichimlik",description:"PET butilkada, 1 litr.",price:6500,image:"https://chortoq.com/wp-content/uploads/2023/10/chortoq-suv-pet-partner-1.jpg",tag:""},
   {id:18,name:"Chortoq gazli suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://chortoq.com/wp-content/uploads/2023/10/chortoq-suv-pet-partner-1.jpg",tag:""},
   {id:19,name:"Chortoq gazli suv 1 L",category:"ichimlik",description:"PET butilkada, 1 litr.",price:6500,image:"https://chortoq.com/wp-content/uploads/2023/10/chortoq-suv-pet-partner-1.jpg",tag:""},
