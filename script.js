@@ -10,15 +10,21 @@ const products = [
   {id:8,name:"Coca-Cola 1 L",category:"ichimlik",description:"Plastik butilkada, 1 litr.",price:10000,image:"https://images.migrosone.com/sanalmarket/product/08010700/8010700_yan-a2f3a9-1650x1650.jpg",tag:""},
   {id:9,name:"Fanta 0,5 L",category:"ichimlik",description:"Apelsin ta'mli, plastik butilkada.",price:7000,image:"https://shop-de.selecta.com/cdn/shop/files/6525633_SHOP_FO_0_5L_PET_FR_GER_D_CON_EAN5000112548082_R1_1100x.png?v=1686603084",tag:""},
   {id:10,name:"Fanta 1 L",category:"ichimlik",description:"Apelsin ta'mli, plastik butilkada.",price:10000,image:"https://cdn.auchan.fr/media/MEDIASTEP164172466_1500x1500/B2CD/",tag:""},
-  {id:11,name:"Sochnaya Dolina sharbat 1 L",category:"ichimlik",description:"O‘rik ta’mli, 1 litrli qadoq.",price:21000,image:"https://olcha.uz/image/original/products/2023-01-13/sok-sochnaya-dolina-1l-abrikos-189788-0.jpg",tag:""},
-  {id:12,name:"Chortoq gazsiz suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://cdn.bigmart.uz/file/hub/file/2026/5/25/3ECf44CvyIbZNWZYMZPYbpLlweN.jpg",tag:""},
-  {id:13,name:"Chortoq gazsiz suv 1 L",category:"ichimlik",description:"PET butilkada, 1 litr.",price:6500,image:"https://api.a5apteka.uz/uploads/2025-06-20/dffca46d-2d51-4807-92c6-d6914ea7ec26.webp",tag:""},
-  {id:14,name:"Chortoq gazli suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://cdn.bigmart.uz/file/hub/file/2026/5/25/3ECgkN1n1wwNJFvKZ6inUMRp8gt.jpg",tag:""},
-  {id:15,name:"Chortoq gazli suv 1 L",category:"ichimlik",description:"PET butilkada, 1 litr.",price:6500,image:"https://yastatic.net/avatars/get-grocery-goods/2888787/4a8e0229-05af-42d7-8cb3-63bc670cc169/464x464-origin",tag:""},
 
-  {id:16,name:"Achchiq sous",category:"sous",description:"Somsa ta'mini yanada ochadigan achchiq sous.",price:3000,image:"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp",tag:""},
-  {id:17,name:"Sarimsoqli sous",category:"sous",description:"Mayin va xushbo‘y sarimsoqli sous.",price:3000,image:"https://server.veneziagrill.no/storage/component_items/1777198454_Hvitl%C3%B8kssaus.webp",tag:""},
-  {id:18,name:"Ketchup",category:"sous",description:"Klassik pomidorli sous.",price:2000,image:"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp",tag:""}
+  {id:11,name:"Sochnaya Dolina — Olma 1 L",category:"ichimlik",description:"Olmadan tayyorlangan 1 litrli sharbat.",price:21000,image:"https://naturaljuice.uz/wp-content/uploads/2025/09/Яюлоко-455x1024.png",tag:""},
+  {id:12,name:"Sochnaya Dolina — Shaftoli 1 L",category:"ichimlik",description:"Shaftoli va olma nektari, 1 litr.",price:21000,image:"https://naturaljuice.uz/wp-content/uploads/2025/09/Персик-455x1024.png",tag:""},
+  {id:13,name:"Sochnaya Dolina — O‘rik 1 L",category:"ichimlik",description:"O‘rik nektari, 1 litrli qadoq.",price:21000,image:"https://naturaljuice.uz/wp-content/uploads/2025/09/Абрикос-455x1024.png",tag:""},
+  {id:14,name:"Sochnaya Dolina — Apelsin 1 L",category:"ichimlik",description:"Apelsin nektari, 1 litrli qadoq.",price:21000,image:"https://naturaljuice.uz/wp-content/uploads/2025/09/Апельсин-455x1024.png",tag:""},
+  {id:15,name:"Sochnaya Dolina — Ananas 1 L",category:"ichimlik",description:"Ananas nektari, 1 litrli qadoq.",price:21000,image:"https://naturaljuice.uz/wp-content/uploads/2025/09/Ананас-scaled.png",tag:""},
+
+  {id:16,name:"Chortoq gazsiz suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://cdn.bigmart.uz/file/hub/file/2026/5/25/3ECf44CvyIbZNWZYMZPYbpLlweN.jpg",tag:""},
+  {id:17,name:"Chortoq gazsiz suv 1 L",category:"ichimlik",description:"PET butilkada, 1 litr.",price:6500,image:"https://api.a5apteka.uz/uploads/2025-06-20/dffca46d-2d51-4807-92c6-d6914ea7ec26.webp",tag:""},
+  {id:18,name:"Chortoq gazli suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://cdn.bigmart.uz/file/hub/file/2026/5/25/3ECgkN1n1wwNJFvKZ6inUMRp8gt.jpg",tag:""},
+  {id:19,name:"Chortoq gazli suv 1 L",category:"ichimlik",description:"PET butilkada, 1 litr.",price:6500,image:"https://yastatic.net/avatars/get-grocery-goods/2888787/4a8e0229-05af-42d7-8cb3-63bc670cc169/464x464-origin",tag:""},
+
+  {id:20,name:"Achchiq sous",category:"sous",description:"Somsa ta'mini yanada ochadigan achchiq sous.",price:3000,image:"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp",tag:""},
+  {id:21,name:"Sarimsoqli sous",category:"sous",description:"Mayin va xushbo‘y sarimsoqli sous.",price:3000,image:"https://server.veneziagrill.no/storage/component_items/1777198454_Hvitl%C3%B8kssaus.webp",tag:""},
+  {id:22,name:"Ketchup",category:"sous",description:"Klassik pomidorli sous.",price:2000,image:"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp",tag:""}
 ];
 const money = n => new Intl.NumberFormat("uz-UZ").format(n) + " so‘m";
 const grid = document.getElementById("product-grid");
