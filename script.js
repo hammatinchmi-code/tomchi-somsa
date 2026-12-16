@@ -1,17 +1,17 @@
 const products = [
-  {id:1,name:"Go‘shtli somsa",category:"somsa",description:"An'anaviy ta'm, shirali go‘shtli masalliq.",price:15000,image:"https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",tag:"ENG SEVIMLI"},
-  {id:2,name:"Tovuqli somsa",category:"somsa",description:"Yumshoq tovuq go‘shti va xushbo‘y ziravorlar.",price:13000,image:"https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80",tag:"YANGI"},
-  {id:3,name:"Qovoqli somsa",category:"somsa",description:"Yengil va mazali qovoqli masalliq.",price:10000,image:"https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:4,name:"Kartoshkali somsa",category:"somsa",description:"To‘yimli kartoshka va mayin xamir.",price:9000,image:"https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:5,name:"Go‘shtli mini somsa",category:"somsa",description:"Bir luqmalik, dasturxonga juda mos.",price:8000,image:"https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:6,name:"Tandir somsa",category:"somsa",description:"Tandir uslubidagi oltinrang qarsildoq somsa.",price:18000,image:"https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80",tag:"MAXSUS"}
-  {id:7,name:"Qora choy",category:"ichimlik",description:"Somsa bilan juda mos keladigan damlangan choy.",price:5000,image:"https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:8,name:"Cola",category:"ichimlik",description:"Sovutilgan gazli ichimlik.",price:8000,image:"https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:9,name:"Mineral suv",category:"ichimlik",description:"Salqin ichimlik suvi.",price:4000,image:"https://images.unsplash.com/photo-1560023907-5f339617ea30?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:10,name:"Ayran",category:"ichimlik",description:"Yengil va salqin qatiqli ichimlik.",price:7000,image:"https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:11,name:"Achchiq sous",category:"sous",description:"Somsa ta'mini yanada ochadigan achchiq sous.",price:3000,image:"https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:12,name:"Sarimsoqli sous",category:"sous",description:"Mayin va xushbo‘y sarimsoqli sous.",price:3000,image:"https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80",tag:""},
-  {id:13,name:"Ketchup",category:"sous",description:"Klassik pomidorli sous.",price:2000,image:"https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=80",tag:""}
+  {id:1,name:"Go‘shtli somsa",category:"somsa",description:"An'anaviy ta'm, shirali go‘shtli masalliq.",price:15000,image:"https://samarkandterrace.jp/assets/dish-samsa-B-gBZPNp.jpg",tag:"ENG SEVIMLI"},
+  {id:2,name:"Tovuqli somsa",category:"somsa",description:"Yumshoq tovuq go‘shti va xushbo‘y ziravorlar.",price:13000,image:"https://plovbox.ru/img/23593378.jpg",tag:"YANGI"},
+  {id:3,name:"Qovoqli somsa",category:"somsa",description:"Yengil va mazali qovoqli masalliq.",price:10000,image:"https://pbs.twimg.com/media/Fq7yhxeXgAADjU0.jpg",tag:""},
+  {id:4,name:"Kartoshkali somsa",category:"somsa",description:"To‘yimli kartoshka va mayin xamir.",price:9000,image:"https://lafoy.ru/photo_l/foto-2643-2.jpg",tag:""},
+  {id:5,name:"Go‘shtli mini somsa",category:"somsa",description:"Bir luqmalik, dasturxonga juda mos.",price:8000,image:"https://plovbox.ru/img/23593378.jpg",tag:""},
+  {id:6,name:"Tandir somsa",category:"somsa",description:"Tandir uslubidagi oltinrang qarsildoq somsa.",price:18000,image:"https://samarkandterrace.jp/assets/dish-samsa-B-gBZPNp.jpg",tag:"MAXSUS"},
+  {id:7,name:"Qora choy",category:"ichimlik",description:"Somsa bilan juda mos keladigan damlangan choy.",price:5000,image:"https://www.afisha.uz/uploads/media/2018/05/0910650_m.jpeg",tag:""},
+  {id:8,name:"Cola",category:"ichimlik",description:"Sovutilgan gazli ichimlik.",price:8000,image:"https://images.bolt.eu/store/2025/2025-04-20/1e325bb3-2d0b-4928-9f4c-f03718f6927b.png",tag:""},
+  {id:9,name:"Mineral suv",category:"ichimlik",description:"Salqin ichimlik suvi.",price:4000,image:"https://images.ctfassets.net/33ggwxhtau8k/5WhKqYG57uSmofY9LkMUov/42665de191bca90aaf7166e8d3e52e73/interno_02.jpg",tag:""},
+  {id:10,name:"Ayran",category:"ichimlik",description:"Yengil va salqin qatiqli ichimlik.",price:7000,image:"https://www.atravel.blog/content/images/recipes/ayran.webp",tag:""},
+  {id:11,name:"Achchiq sous",category:"sous",description:"Somsa ta'mini yanada ochadigan achchiq sous.",price:3000,image:"https://haushaltwohnen.de/cdn/shop/articles/homemade-ketchup-mustard-mayonnaise-sauce-ingredients-dark-top-view_114579-4970_1200x1200.jpg?v=1637672283",tag:""},
+  {id:12,name:"Sarimsoqli sous",category:"sous",description:"Mayin va xushbo‘y sarimsoqli sous.",price:3000,image:"https://www.johnsburger.de/assets/img/speisen/38.webp",tag:""},
+  {id:13,name:"Ketchup",category:"sous",description:"Klassik pomidorli sous.",price:2000,image:"https://plovbox.ru/img/23593378.jpg",tag:""}
 ];
 const money = n => new Intl.NumberFormat("uz-UZ").format(n) + " so‘m";
 const grid = document.getElementById("product-grid");
