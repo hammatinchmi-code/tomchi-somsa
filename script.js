@@ -10,7 +10,7 @@ const products = [
   {id:8,name:"Coca-Cola 1 L",category:"ichimlik",description:"Plastik butilkada, 1 litr.",price:10000,image:"https://images.migrosone.com/sanalmarket/product/08010700/8010700_yan-a2f3a9-1650x1650.jpg",tag:""},
   {id:9,name:"Fanta 0,5 L",category:"ichimlik",description:"Apelsin ta'mli, plastik butilkada.",price:7000,image:"https://shop-de.selecta.com/cdn/shop/files/6525633_SHOP_FO_0_5L_PET_FR_GER_D_CON_EAN5000112548082_R1_1100x.png?v=1686603084",tag:""},
   {id:10,name:"Fanta 1 L",category:"ichimlik",description:"Apelsin ta'mli, plastik butilkada.",price:10000,image:"https://cdn.auchan.fr/media/MEDIASTEP164172466_1500x1500/B2CD/",tag:""},
-  {id:11,name:"Chortoq sharbat 1 L",category:"ichimlik",description:"1 litrli qadoqda mevali sharbat.",price:21000,image:"https://chortoq.com/wp-content/uploads/2026/08/chortoq-sok-poster.png",tag:""},
+  {id:11,name:"Sochnaya Dolina sharbat 1 L",category:"ichimlik",description:"O‘rik ta’mli, 1 litrli qadoq.",price:21000,image:"https://olcha.uz/image/original/products/2023-01-13/sok-sochnaya-dolina-1l-abrikos-189788-0.jpg",tag:""},
   {id:12,name:"Chortoq gazsiz suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://cdn.bigmart.uz/file/hub/file/2026/5/25/3ECf44CvyIbZNWZYMZPYbpLlweN.jpg",tag:""},
   {id:13,name:"Chortoq gazsiz suv 1 L",category:"ichimlik",description:"PET butilkada, 1 litr.",price:6500,image:"https://api.a5apteka.uz/uploads/2025-06-20/dffca46d-2d51-4807-92c6-d6914ea7ec26.webp",tag:""},
   {id:14,name:"Chortoq gazli suv 0,5 L",category:"ichimlik",description:"PET butilkada, 500 ml.",price:4500,image:"https://cdn.bigmart.uz/file/hub/file/2026/5/25/3ECgkN1n1wwNJFvKZ6inUMRp8gt.jpg",tag:""},
@@ -32,7 +32,7 @@ function renderProducts(filter="all"){
     const fallback=p.category==="somsa"
       ?"https://www.willflyforfood.net/wp-content/uploads/2021/12/uzbek-food-samsa.jpg"
       :p.category==="ichimlik"
-        ?"https://api.a5apteka.uz/uploads/2025-06-20/dffca46d-2d51-4807-92c6-d6914ea7ec26.webp"
+        ?"https://olcha.uz/image/original/products/2023-01-13/sok-sochnaya-dolina-1l-abrikos-189788-0.jpg"
         :"https://itsonly.recipes/images/recipeimages/rustic-garlic-infused-tomato-sauce.webp";
     return `<article class="product-card"><div class="product-image"><img loading="lazy" src="${p.image}" alt="${p.name}" onerror="this.onerror=null;this.src='${fallback}'">${p.tag?`<span class="product-tag">${p.tag}</span>`:""}</div><div class="product-info"><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><span class="product-price">${money(p.price)}</span><button class="add-button" data-add="${p.id}" aria-label="${p.name} savatga qo‘shish">+</button></div></div></article>`;
   }).join("");
